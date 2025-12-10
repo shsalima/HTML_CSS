@@ -1,0 +1,78 @@
+<!DOCTYPE html> 
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      margin: 0;
+     
+    
+    }
+
+    nav {
+      background: #d45959;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 19px 25px;
+      position: relative;
+    }
+
+    .logo {
+      font-size: 33px;
+    }
+
+   
+    .menu {
+      list-style: none;
+      display: none;
+      flex-direction: column;
+      background: #d45959;
+      position: absolute;
+      top: 100%;
+      right: 30px;
+      padding:15px;
+      border-radius: 5px;
+      
+    }
+    .menu li{
+      margin: 8px 0px;
+      
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+    }
+
+    
+    .hamburger {
+     
+      font-size: 31px;
+      cursor: pointer;
+    }
+
+  
+    .hamburger:hover + .menu, .menu:hover {
+      display: flex;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">SiteALM</div>
+
+    <div class="hamburger">☰</div>
+
+    <ul class="menu">
+      <li><a href="#">Accueil</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+</body>
+</html>

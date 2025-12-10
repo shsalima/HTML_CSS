@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      background: white;
+      color: black;
+      transition: 0.3s;
+      text-align: center;
+      padding: 50px;
+    }
+
+    
+    .dark-mode {
+      background: #121212;
+      color: white;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: black;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .dark-mode button {
+      background: white;
+      color: black;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Bonjour Amilas</h1>
+  <p>Lorem, ipsum dolor sit amet </p>
+
+  <button id="toggle">changer thème</button>
+
+  <script>
+    // onclick => event 
+    document.getElementById("toggle").onclick = () => {
+      // toggle => kador okat3awd dor ila kan lclass dark-mode mawajadch zido ila kan mojod 7ydo ON/OFF
+      // classList => hiya property dyal aya element html f js kat3amel m3a classat fiha bzaf dyale method(add ,remove,tggle, contains =>wach class kayn ola la kayraj3 true ola false)
+      document.body.classList.toggle("dark-mode");
+    };
+  </script>
+
+</body>
+</html>
